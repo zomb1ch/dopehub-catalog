@@ -1,31 +1,35 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "modules": [
     {
-      "id": "com.dopehub.notes",
-      "name": "Быстрые заметки",
+      "id": "com.dopehub.clock",
+      "name": "Часы и аптайм",
       "version": "1.0.0",
-      "summary": "Короткие заметки с закреплением, поиском по последним записям и локальным хранением.",
-      "description": "Демонстрационный модуль DopeHub. Показывает полный цикл: декларативные настройки, быстрые действия, собственную панель и хранение данных в каталоге модуля.",
+      "kind": "program",
+      "elevated": false,
+      "summary": "Отдельная небольшая программа: текущее время, дата и аптайм компьютера в собственном окне.",
+      "description": "Самостоятельная программа на WinForms (Windows PowerShell). DopeHub устанавливает и обновляет её файлы, запускает по кнопке и может остановить процесс. Своё окно и собственные настройки — хаб не рисует интерфейс за неё.",
       "author": "DopeHub",
-      "category": "Продуктивность",
-      "icon": "notebook-pen",
-      "accent": "#F6B44B",
-      "repo": "zomb1ch/dopehub-notes",
-      "homepage": "https://github.com/zomb1ch/dopehub-notes"
+      "category": "Программы",
+      "icon": "clock",
+      "accent": "#7DD3FC",
+      "repo": "zomb1ch/dopehub-clock",
+      "homepage": "https://github.com/zomb1ch/dopehub-clock"
     },
     {
-      "id": "com.dopehub.pulse",
-      "name": "Пульс системы",
+      "id": "com.dopehub.file-extensions",
+      "name": "Расширения файлов",
       "version": "1.0.0",
-      "summary": "Живой обзор загрузки процессора, памяти и аптайма без установки тяжёлых служб.",
-      "description": "Демонстрационный модуль-панель. Показывает, как модуль может отдавать живые данные в едином интерфейсе DopeHub и менять их через декларативные настройки.",
+      "kind": "tweak",
+      "elevated": false,
+      "summary": "Включает показ расширений файлов в Проводнике Windows. Обратимая настройка без прав администратора.",
+      "description": "Твик Windows: команда apply включает отображение расширений файлов, revert возвращает прежнее значение. Исходная настройка сохраняется в папке данных модуля. Изменение затрагивает только текущего пользователя (HKCU).",
       "author": "DopeHub",
-      "category": "Система",
-      "icon": "activity",
-      "accent": "#55D6F2",
-      "repo": "zomb1ch/dopehub-pulse",
-      "homepage": "https://github.com/zomb1ch/dopehub-pulse"
+      "category": "Кастомизация Windows",
+      "icon": "eye",
+      "accent": "#F6B44B",
+      "repo": "zomb1ch/dopehub-file-extensions",
+      "homepage": "https://github.com/zomb1ch/dopehub-file-extensions"
     }
   ]
 }
