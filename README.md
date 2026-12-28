@@ -13,6 +13,7 @@ https://raw.githubusercontent.com/zomb1ch/dopehub-catalog/main/catalog.json
 |---|---|---|
 | Часы и аптайм (`com.dopehub.clock`) | отдельная программа | [zomb1ch/dopehub-clock](https://github.com/zomb1ch/dopehub-clock) |
 | Расширения файлов (`com.dopehub.file-extensions`) | твик Windows | [zomb1ch/dopehub-file-extensions](https://github.com/zomb1ch/dopehub-file-extensions) |
+| EarTrumpet+ (`com.dopehub.eartrumpet`) | отдельная программа | [zomb1ch/dopehub-eartrumpet](https://github.com/zomb1ch/dopehub-eartrumpet) |
 
 ## Добавить свой модуль
 
