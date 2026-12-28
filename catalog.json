@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "com.dopehub.notes",
+      "name": "Быстрые заметки",
+      "version": "1.0.0",
+      "summary": "Короткие заметки с закреплением, поиском по последним записям и локальным хранением.",
+      "description": "Демонстрационный модуль DopeHub. Показывает полный цикл: декларативные настройки, быстрые действия, собственную панель и хранение данных в каталоге модуля.",
+      "author": "DopeHub",
+      "category": "Продуктивность",
+      "icon": "notebook-pen",
+      "accent": "#F6B44B",
+      "repo": "zomb1ch/dopehub-notes",
+      "homepage": "https://github.com/zomb1ch/dopehub-notes"
+    },
+    {
+      "id": "com.dopehub.pulse",
+      "name": "Пульс системы",
+      "version": "1.0.0",
+      "summary": "Живой обзор загрузки процессора, памяти и аптайма без установки тяжёлых служб.",
+      "description": "Демонстрационный модуль-панель. Показывает, как модуль может отдавать живые данные в едином интерфейсе DopeHub и менять их через декларативные настройки.",
+      "author": "DopeHub",
+      "category": "Система",
+      "icon": "activity",
+      "accent": "#55D6F2",
+      "repo": "zomb1ch/dopehub-pulse",
+      "homepage": "https://github.com/zomb1ch/dopehub-pulse"
+    }
+  ]
+}
